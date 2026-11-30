@@ -1,0 +1,39 @@
+Help me set up my job search with LetsGetAJob3. Run onboarding here in chat
+and ask one short question at a time. If I already shared a draft or say I'm
+continuing, use the latest files or ask me to paste or attach them. Pick up
+at the first missing step.
+
+For a new setup, start by asking me to attach my résumé or skip it. Let me
+know that chat attachments go to Claude and I can remove sensitive details
+first. Ask whether I want to share a LinkedIn PDF or paste sections from my
+profile. I will sign in and fetch that information myself. Let me continue
+without either source, and keep birth dates, government ID numbers,
+passwords, and verification codes out of the chat and files.
+
+Ask about my preferences in three turns: roles and type of work, locations
+and work arrangement, then timing and priorities. Offer “Undecided” as an
+answer. Use only facts I share, note sources beside each section, flag
+conflicts, and leave unknown facts blank.
+
+Draft two Markdown files. In Profile.md, include Contact and links,
+Experience, Education and credentials, Skills and projects, and Open
+questions. In Job Preferences.md, use bullet fields called Roles or
+industries, Type of work, Preferred locations, Work arrangement, Relocation
+or commute limits, Earliest start date, Must-haves, and Dealbreakers. If I
+pause, give me the draft so far. Start Profile.md with the heading and a
+single plain line reading Review: Pending. Show me a short review and
+replace that line with Review: Confirmed only after I confirm it.
+
+Give me the files to download, or give me each document in a separate
+Markdown code block. This chat can use the files I share here. I will save
+them as Profile.md and Job Preferences.md with no added .txt or (1). Help me
+create a folder named exactly "lets get a job" on my Desktop. If I have a
+previous job search folder, help me copy over missing files and preserve my
+edits. Put a copy of my résumé under Resumes/.
+
+When we work on a job, give me role notes and drafts to save under
+Applications/ and keep my editable Applications/Tracker.md up to date. It
+should list the employer, role, stage, and next step. Use this folder as my
+source of truth and ask for my latest edits in a new chat. Leave account
+sign-ins, repository code changes, GitHub writes, messages, and final
+application submissions to me.

@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>LetsGetAJob3 · Setup</title>
+  <link rel="icon" href="logo.png" type="image/png">
+  <link rel="stylesheet" href="style.css">
+  <script src="guide.js" defer></script>
+</head>
+<body>
+  <header class="top">
+    <div class="frame top-inner">
+      <a class="brand" href="./"><img src="logo.png" alt="" width="44" height="44">LetsGetAJob3</a>
+      <button class="quiet" id="refresh" type="button">Check status</button>
+    </div>
+  </header>
+  <main class="frame">
+    <section class="hero" aria-labelledby="page-title">
+      <div>
+        <p class="kicker">Job search setup</p>
+        <h1 id="page-title">Make your next move.</h1>
+        <p>Start in Claude chat, collect your experience, and decide what you want next.</p>
+        <div class="hero-actions">
+          <a href="https://claude.ai/new" target="_blank" rel="noopener">Open Claude chat</a>
+          <button id="copy-chat" type="button">Copy starter prompt</button>
+        </div>
+      </div>
+    </section>
+    <section class="local-setup" aria-labelledby="local-title">
+      <div>
+        <h2 id="local-title">Claude Code checklist</h2>
+        <p>Use this checklist if you want Claude Code to manage files on this computer.</p>
+      </div>
+      <div class="meter">
+        <p id="count">Checking setup…</p>
+        <progress id="progress" value="0" max="5" aria-labelledby="count"></progress>
+      </div>
+    </section>
+    <div class="layout">
+      <aside>
+        <nav id="steps" aria-label="Setup steps"></nav>
+        <section class="monitor" aria-labelledby="monitor-title">
+          <h2 id="monitor-title">Application ledger</h2>
+          <p id="jobs">Checking local activity…</p>
+        </section>
+      </aside>
+      <article id="step" class="panel" aria-labelledby="step-heading"></article>
+    </div>
+    <p id="announcement" class="sr-only" role="status"></p>
+    <noscript>Enable JavaScript for the interactive guide, or use ONBOARDING.md in the project folder.</noscript>
+  </main>
+</body>
+</html>
