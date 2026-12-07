@@ -55,7 +55,9 @@ résumé. Supply `resume_family` and `family_source` to make an explicit choice.
 Register existing resume variants with `resume FILE`, where FILE contains path,
 family, region and source. The installed `pdftotext` reader checks the PDF's
 contact block, excluding the school's location in Education, and records a hash.
-Register the user's selected PDF before preparing a role.
+Register the user's selected PDF before preparing a role. Before you register
+a new or edited résumé, walk the user through the OpenResume parser check in
+ONBOARDING.md, step 2.
 The preparation plan must match the actually uploaded resume and approved hash.
 A job-location, profile or file change requires a new preparation and review.
 

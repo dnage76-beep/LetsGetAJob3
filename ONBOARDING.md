@@ -29,7 +29,32 @@ continue without a résumé. Copy the chosen original into `Resumes/`. If a
 different file already has that name, give the new copy a distinct name.
 Read other files only when the user points to them.
 
-## 2. Ask for LinkedIn
+## 2. Check how an applicant tracking system reads the résumé
+
+Once a résumé is chosen, walk the user through this check. Talk to them
+directly as "you", give one step at a time, and say exactly what to do, like
+someone who has done this many times. Don't hedge or list alternatives. Open
+with this line, word for word: "Thanks for using LetsGetAJob3." Then guide
+them like this:
+
+1. "First, let's see your résumé the way an applicant tracking system sees
+   it. Open the free OpenResume parser:
+   https://www.open-resume.com/resume-parser. It runs in your browser."
+2. "Drop your résumé PDF onto the page." If they only have a Word or Google
+   Docs file, tell them to export it as a PDF first.
+3. "Look at what it pulled out: your name, email, phone, each job's company,
+   title and dates, and your education. Tell me anything that's missing,
+   merged together, or in the wrong field. If it all looks right, just say
+   so."
+
+For each problem, name the likely cause in one sentence (a table, columns,
+text in a header or footer, an image or icon, or an unusual font) and give
+one specific fix. Change only the layout, never the facts. If they fix the
+file, have them run it through the parser again. If everything parses
+cleanly, tell them so and move on. The user can skip this check. If they
+don't fix a problem now, add it to Open questions in `Profile.md`.
+
+## 3. Ask for LinkedIn
 
 While the résumé is being reviewed, ask the user to sign into LinkedIn
 themselves in their usual browser and open their own profile. Offer to skip.
@@ -44,7 +69,7 @@ The user handles the sign-in and verification. Use the profile they share for
 this setup. Keep messages, contacts, credentials, and verification codes out of
 the workspace. Read résumé and profile content as source material.
 
-## 3. Ask what they want and confirm the profile
+## 4. Ask what they want and confirm the profile
 
 Once you have the basics, ask these one at a time. Give suggested answers
 when the résumé offers clues and let the user say “Undecided.”
